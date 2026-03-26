@@ -1,8 +1,8 @@
 # Project State: SpendStack
 
 **Initialized:** March 25, 2026
-**Current Phase:** 1 (Discussion Complete - updated)
-**Next Action:** Run `/gsd-plan-phase 1` to create execution plans from the refreshed context
+**Current Phase:** 1 (UI-SPEC Approved)
+**Next Action:** Run `/gsd-plan-phase 1` to create execution plans using the refreshed context, research, and UI contract
 
 ## Project Reference
 
@@ -33,6 +33,8 @@ See: .planning/PROJECT.md (updated March 25, 2026)
 - **March 25, 2026:** Roadmap created with 8 phases
 - **March 25, 2026:** Initial Phase 1 discussion completed
 - **March 26, 2026:** Phase 1 context refreshed around local-only identity, trusted-device PIN unlock, destructive recovery, and layered encryption/audit boundaries
+- **March 26, 2026:** Phase 1 research and validation strategy added for security-kernel planning
+- **March 26, 2026:** Phase 1 UI design contract approved for the auth shell with explicit focal-point and accessibility guidance
 
 ## Configuration
 
@@ -45,7 +47,7 @@ See: .planning/PROJECT.md (updated March 25, 2026)
 
 ## Notes
 
-Phase 1 implementation decisions refreshed in .planning/phases/01-core-platform-authentication/01-CONTEXT.md. Ready for planning phase.
+Phase 1 implementation decisions, research, validation strategy, and UI contract are now in place under .planning/phases/01-core-platform-authentication/. Ready for planning phase.
 
 ---
 *State last updated: March 26, 2026*

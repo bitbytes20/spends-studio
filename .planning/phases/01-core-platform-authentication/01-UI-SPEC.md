@@ -98,6 +98,7 @@ Accent reserved for: primary submit action, current auth step indicator, focus o
 
 ### Auth Shell Layout
 
+- The active auth form card is the primary visual anchor on all auth screens; supporting explainer or trust content must remain visually subordinate to the form state the user needs to complete next.
 - Use a single centered auth shell on desktop with a max content width of 960px.
 - Split the shell into two zones when viewport width is 1024px or wider: trust/explainer panel on the left, active auth form on the right.
 - Collapse to a single-column card on narrower widths, with explainer content above the form.
@@ -115,6 +116,7 @@ Accent reserved for: primary submit action, current auth step indicator, focus o
 - Validate on blur, then revalidate on change after the field has been touched.
 - Reserve inline error text directly below the relevant field; do not use toast-only validation for auth inputs.
 - Password visibility toggle is allowed, but it must not shift input height or width.
+- All icon-only actions must include an accessible name via visible adjacent text, tooltip plus `aria-label`, or an equivalent explicit label. Password visibility toggle and back/close affordances cannot ship as unlabeled icons.
 - Email field label must use "Email" while helper text clarifies that this is a local sign-in identity in v1.
 
 ### PIN Unlock
